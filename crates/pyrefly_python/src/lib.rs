@@ -34,7 +34,7 @@ pub mod symbol_kind;
 pub mod sys_info;
 
 /// Suffixes of python files that can be processed.
-pub const PYTHON_EXTENSIONS: &[&str] = &["py", "pyi", "ipynb"];
+pub const PYTHON_EXTENSIONS: &[&str] = &["py", "pyi", "ipynb", "ptl"];
 
 /// Suffixes of compiled python modules
 pub const COMPILED_FILE_SUFFIXES: &[&str] = &["pyc", "pyx", "pyd"];
