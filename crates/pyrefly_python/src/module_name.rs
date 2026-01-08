@@ -325,7 +325,7 @@ impl ModuleName {
             Some(file_name) => {
                 let splits: Vec<&str> = file_name.rsplitn(2, '.').collect();
                 if splits.len() != 2
-                    || !(splits[0] == "py" || splits[0] == "pyi" || splits[0] == "ipynb")
+                    || !(splits[0] == "py" || splits[0] == "pyi" || splits[0] == "ipynb" || splits[0] == "ptl")
                 {
                     return Err(anyhow::anyhow!(PathConversionError::InvalidExtension {
                         file_name: file_name.to_owned(),

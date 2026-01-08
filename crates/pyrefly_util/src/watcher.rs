@@ -202,7 +202,7 @@ impl Watchman {
                     relative_root: Some(PathBuf::from(".")),
                     expression: Some(Expr::All(vec![
                         Expr::FileType(FileType::Regular),
-                        Expr::Suffix(vec![PathBuf::from("py"), PathBuf::from("pyi")]),
+                        Expr::Suffix(vec![PathBuf::from("py"), PathBuf::from("pyi"), PathBuf::from("ptl")]),
                     ])),
                     ..SubscribeRequest::default()
                 },

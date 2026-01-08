@@ -631,7 +631,7 @@ impl ConfigFile {
     }
 
     pub fn default_project_includes() -> Globs {
-        Globs::new(vec!["**/*.py*".to_owned(), "**/*.ipynb".to_owned()])
+        Globs::new(vec!["**/*.py*".to_owned(), "**/*.ipynb".to_owned(), "**/*.ptl".to_owned()])
             .unwrap_or_else(|_| Globs::empty())
     }
 

@@ -139,7 +139,7 @@ fn find_one_part_in_root(
         }
     }
     // Second check if `name` corresponds to a single-file module.
-    for candidate_file_suffix in ["pyi", "py"] {
+    for candidate_file_suffix in ["pyi", "py", "ptl"] {
         let candidate_path = root.join(format!("{name}.{candidate_file_suffix}"));
         if candidate_path.exists() {
             let result = FindResult::single_file(candidate_path.clone(), candidate_file_suffix);
@@ -267,7 +267,7 @@ fn find_one_part_prefix<'a>(
                             && path.is_file()
                             && !["__init__", "__main__"].contains(&stem)
                         {
-                            if ["pyi", "py"].contains(&ext) {
+                            if ["pyi", "py", "ptl"].contains(&ext) {
                                 results.push((
                                     FindResult::single_file(path.clone(), ext),
                                     ModuleName::from_str(stem),
